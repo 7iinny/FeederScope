@@ -58,6 +58,9 @@ const go = async (suffix = '') => {
   if (!offline) assert(result.ok())
   await item('nav a[aria-current="page"]').waitFor()
   await page.evaluate(() => document.fonts.ready)
+  // React mounts the logo after the document load event. Check the decoded
+  // image, including on an uncached Pages visit.
+  await item('header img').evaluate((img) => img.decode())
   assert(await item('header img').evaluate((img) => img.complete && img.naturalWidth > 0))
 }
 const escape = async () => {
