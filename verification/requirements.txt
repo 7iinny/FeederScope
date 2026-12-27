@@ -1,0 +1,2 @@
+# Optional external reference solver. The notebook and check_flow.py do not import it.
+pandapower==3.5.6

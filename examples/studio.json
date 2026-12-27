@@ -1,0 +1,245 @@
+{
+  "kind": "FeederScope",
+  "version": 1,
+  "grid": {
+    "voltageV": 400,
+    "floorPct": 95,
+    "ceilPct": 105,
+    "batteryNode": "B1",
+    "nodes": [
+      {
+        "id": "B1",
+        "parent": "grid",
+        "rOhm": 0.06,
+        "xOhm": 0.02,
+        "limitA": 250,
+        "loadShare": 1,
+        "pvShare": 1,
+        "pf": 1
+      }
+    ]
+  },
+  "timeline": {
+    "source": "demo",
+    "label": "Replanned",
+    "capacityKWh": 108,
+    "segments": [
+      {
+        "start": 0,
+        "end": 60,
+        "load": 36,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 80,
+        "discharge": 0
+      },
+      {
+        "start": 60,
+        "end": 120,
+        "load": 32,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 1.9662369515643736,
+        "discharge": 0
+      },
+      {
+        "start": 120,
+        "end": 180,
+        "load": 75,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 180,
+        "end": 240,
+        "load": 75,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 240,
+        "end": 300,
+        "load": 78,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 300,
+        "end": 360,
+        "load": 83,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 360,
+        "end": 420,
+        "load": 55,
+        "pv": 5,
+        "availablePv": 5,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 420,
+        "end": 480,
+        "load": 88,
+        "pv": 26,
+        "availablePv": 26,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 480,
+        "end": 540,
+        "load": 115,
+        "pv": 59,
+        "availablePv": 59,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 540,
+        "end": 600,
+        "load": 128,
+        "pv": 107,
+        "availablePv": 107,
+        "charge": 0,
+        "discharge": 6.299999999999997
+      },
+      {
+        "start": 600,
+        "end": 660,
+        "load": 132,
+        "pv": 139,
+        "availablePv": 139,
+        "charge": 7,
+        "discharge": 0
+      },
+      {
+        "start": 660,
+        "end": 720,
+        "load": 192,
+        "pv": 167,
+        "availablePv": 167,
+        "charge": 0,
+        "discharge": 25
+      },
+      {
+        "start": 720,
+        "end": 780,
+        "load": 167,
+        "pv": 184,
+        "availablePv": 184,
+        "charge": 20.777777777777775,
+        "discharge": 0
+      },
+      {
+        "start": 780,
+        "end": 840,
+        "load": 169,
+        "pv": 176,
+        "availablePv": 176,
+        "charge": 7,
+        "discharge": 0
+      },
+      {
+        "start": 840,
+        "end": 900,
+        "load": 186,
+        "pv": 149,
+        "availablePv": 149,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 900,
+        "end": 960,
+        "load": 203,
+        "pv": 106,
+        "availablePv": 106,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 960,
+        "end": 1020,
+        "load": 144,
+        "pv": 64,
+        "availablePv": 64,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 1020,
+        "end": 1080,
+        "load": 162,
+        "pv": 27,
+        "availablePv": 27,
+        "charge": 0,
+        "discharge": 73.76961325640795
+      },
+      {
+        "start": 1080,
+        "end": 1140,
+        "load": 155,
+        "pv": 5,
+        "availablePv": 5,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 1140,
+        "end": 1200,
+        "load": 135,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 1200,
+        "end": 1260,
+        "load": 111,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 1260,
+        "end": 1320,
+        "load": 120,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 1320,
+        "end": 1380,
+        "load": 97,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      },
+      {
+        "start": 1380,
+        "end": 1440,
+        "load": 82,
+        "pv": 0,
+        "availablePv": 0,
+        "charge": 0,
+        "discharge": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,1144 @@
+{
+  "study": {
+    "scenario": {
+      "hours": [
+        {
+          "load": 36,
+          "pv": 0,
+          "price": 0.33
+        },
+        {
+          "load": 32,
+          "pv": 0,
+          "price": 0.33
+        },
+        {
+          "load": 30,
+          "pv": 0,
+          "price": 0.33
+        },
+        {
+          "load": 30,
+          "pv": 0,
+          "price": 0.33
+        },
+        {
+          "load": 33,
+          "pv": 0,
+          "price": 0.33
+        },
+        {
+          "load": 38,
+          "pv": 0,
+          "price": 0.33
+        },
+        {
+          "load": 55,
+          "pv": 5,
+          "price": 0.33
+        },
+        {
+          "load": 88,
+          "pv": 26,
+          "price": 0.33
+        },
+        {
+          "load": 115,
+          "pv": 59,
+          "price": 0.72
+        },
+        {
+          "load": 128,
+          "pv": 107,
+          "price": 0.72
+        },
+        {
+          "load": 132,
+          "pv": 139,
+          "price": 1.16
+        },
+        {
+          "load": 127,
+          "pv": 167,
+          "price": 1.16
+        },
+        {
+          "load": 102,
+          "pv": 184,
+          "price": 0.72
+        },
+        {
+          "load": 104,
+          "pv": 176,
+          "price": 0.72
+        },
+        {
+          "load": 121,
+          "pv": 149,
+          "price": 0.72
+        },
+        {
+          "load": 138,
+          "pv": 106,
+          "price": 0.72
+        },
+        {
+          "load": 144,
+          "pv": 64,
+          "price": 0.72
+        },
+        {
+          "load": 162,
+          "pv": 27,
+          "price": 1.28
+        },
+        {
+          "load": 155,
+          "pv": 5,
+          "price": 1.28
+        },
+        {
+          "load": 135,
+          "pv": 0,
+          "price": 1.28
+        },
+        {
+          "load": 111,
+          "pv": 0,
+          "price": 1.28
+        },
+        {
+          "load": 82,
+          "pv": 0,
+          "price": 0.72
+        },
+        {
+          "load": 59,
+          "pv": 0,
+          "price": 0.72
+        },
+        {
+          "load": 44,
+          "pv": 0,
+          "price": 0.33
+        }
+      ],
+      "battery": {
+        "capacity": 108,
+        "power": 80,
+        "efficiency": 0.9,
+        "wear": 0.12,
+        "minSoc": 0.1,
+        "maxSoc": 0.82
+      }
+    },
+    "intensity": [
+      0.78,
+      0.77,
+      0.75,
+      0.74,
+      0.73,
+      0.68,
+      0.61,
+      0.54,
+      0.49,
+      0.4,
+      0.32,
+      0.27,
+      0.23,
+      0.22,
+      0.25,
+      0.34,
+      0.41,
+      0.5,
+      0.62,
+      0.65,
+      0.61,
+      0.56,
+      0.62,
+      0.74
+    ],
+    "jobs": [
+      {
+        "id": "train",
+        "name": "光伏预测训练",
+        "earliest": 2,
+        "deadline": 15,
+        "duration": 4,
+        "power": 45
+      },
+      {
+        "id": "render",
+        "name": "三维渲染",
+        "earliest": 8,
+        "deadline": 21,
+        "duration": 5,
+        "power": 65
+      },
+      {
+        "id": "flow",
+        "name": "电池热仿真",
+        "earliest": 13,
+        "deadline": 24,
+        "duration": 3,
+        "power": 38
+      }
+    ],
+    "objective": "cost",
+    "parallel": 2,
+    "carbonPrice": 260,
+    "packReplay": {
+      "version": 1,
+      "pack": {
+        "series": 100,
+        "parallel": 100,
+        "capacityKWh": 108,
+        "capacityAh": 300,
+        "roundTripEfficiency": 0.92
+      },
+      "groups": [
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 270,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        },
+        {
+          "capacityAh": 300,
+          "initialSoc": 0.1
+        }
+      ],
+      "minSoc": 0.1,
+      "maxSoc": 0.9
+    }
+  },
+  "starts": [
+    2,
+    11,
+    21
+  ],
+  "hours": [
+    {
+      "hour": 0,
+      "charge": 80,
+      "discharge": 0
+    },
+    {
+      "hour": 1,
+      "charge": 1.9662369515643736,
+      "discharge": 0
+    },
+    {
+      "hour": 2,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 3,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 4,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 5,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 6,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 7,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 8,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 9,
+      "charge": 0,
+      "discharge": 6.299999999999997
+    },
+    {
+      "hour": 10,
+      "charge": 7,
+      "discharge": 0
+    },
+    {
+      "hour": 11,
+      "charge": 0,
+      "discharge": 25
+    },
+    {
+      "hour": 12,
+      "charge": 20.777777777777775,
+      "discharge": 0
+    },
+    {
+      "hour": 13,
+      "charge": 7,
+      "discharge": 0
+    },
+    {
+      "hour": 14,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 15,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 16,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 17,
+      "charge": 0,
+      "discharge": 73.76961325640795
+    },
+    {
+      "hour": 18,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 19,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 20,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 21,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 22,
+      "charge": 0,
+      "discharge": 0
+    },
+    {
+      "hour": 23,
+      "charge": 0,
+      "discharge": 0
+    }
+  ],
+  "cost": 1177.9461068165829,
+  "minSoc": 0.1,
+  "maxSoc": 0.9,
+  "pack": {
+    "series": 100,
+    "parallel": 100,
+    "capacityKWh": 108,
+    "capacityAh": 300,
+    "roundTripEfficiency": 0.92
+  },
+  "groups": [
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 270,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    },
+    {
+      "capacityAh": 300,
+      "initialSoc": 0.1
+    }
+  ]
+}

@@ -1,0 +1,3499 @@
+{
+  "solver": "pandapower",
+  "version": "3.5.6",
+  "algorithm": "nr",
+  "cases": {
+    "original": {
+      "totals": {
+        "minV": 375.98316814587474,
+        "maxV": 400.0,
+        "maxLoadingPct": 92.1344865574873,
+        "lossKWh": 62.72023454446595,
+        "sourceKWh": 1680.3946360165562,
+        "lowMinutes": 124.6727900576941,
+        "highMinutes": 0.0,
+        "ampMinutes": 0.0,
+        "flaggedMinutes": 124.6727900576941
+      },
+      "rows": [
+        {
+          "start": 0,
+          "end": 60,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.72059191317305,
+              "angleDeg": -0.8706061879108592,
+              "currentA": 175.4493539118016,
+              "loadingPct": 70.17974156472064,
+              "sendKW": 121.54084564185253,
+              "sendKvar": 1.8469485472842884,
+              "receiveKW": 116.00000000000017,
+              "receiveKvar": 1.6729252171130445e-13,
+              "lossKW": 5.540845641852352,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 121.54084564185253,
+          "sourceKvar": 1.8469485472842884,
+          "lossKW": 5.540845641852352
+        },
+        {
+          "start": 60,
+          "end": 70.65364950687936,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 393.4249887131156,
+              "angleDeg": -0.3136490679668893,
+              "currentA": 63.21040430280203,
+              "loadingPct": 25.284161721120814,
+              "sendKW": 43.79279655100987,
+              "sendKvar": 0.2397333127266421,
+              "receiveKW": 43.0735966128276,
+              "receiveKvar": -7.81477858102274e-13,
+              "lossKW": 0.7191999381822717,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 43.79279655100987,
+          "sourceKvar": 0.2397333127266421,
+          "lossKW": 0.7191999381822717
+        },
+        {
+          "start": 70.65364950687936,
+          "end": 120,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.13765460237755,
+              "angleDeg": -0.23200395272494007,
+              "currentA": 46.75638577816154,
+              "loadingPct": 18.702554311264617,
+              "sendKW": 32.393508729984255,
+              "sendKvar": 0.131169576662038,
+              "receiveKW": 31.999999999997726,
+              "receiveKvar": -1.391448698964484e-13,
+              "lossKW": 0.3935087299865303,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 32.393508729984255,
+          "sourceKvar": 0.131169576662038,
+          "lossKW": 0.3935087299865303
+        },
+        {
+          "start": 120,
+          "end": 180,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 388.39521887763834,
+              "angleDeg": -0.5532058612206053,
+              "currentA": 111.4876499107057,
+              "loadingPct": 44.59505996428228,
+              "sendKW": 77.23730929487039,
+              "sendKvar": 0.7457697649567718,
+              "receiveKW": 75.0000000000002,
+              "receiveKvar": 4.395806660596523e-14,
+              "lossKW": 2.237309294870177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.23730929487039,
+          "sourceKvar": 0.7457697649567718,
+          "lossKW": 2.237309294870177
+        },
+        {
+          "start": 180,
+          "end": 240,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 388.39521887763834,
+              "angleDeg": -0.5532058612206053,
+              "currentA": 111.4876499107057,
+              "loadingPct": 44.59505996428228,
+              "sendKW": 77.23730929487039,
+              "sendKvar": 0.7457697649567718,
+              "receiveKW": 75.0000000000002,
+              "receiveKvar": 4.395806660596523e-14,
+              "lossKW": 2.237309294870177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.23730929487039,
+          "sourceKvar": 0.7457697649567718,
+          "lossKW": 2.237309294870177
+        },
+        {
+          "start": 240,
+          "end": 300,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.9152944378093,
+              "angleDeg": -0.5760466468800717,
+              "currentA": 116.09060442449396,
+              "loadingPct": 46.43624176979758,
+              "sendKW": 80.42586511841598,
+              "sendKvar": 0.8086217061387124,
+              "receiveKW": 78.0,
+              "receiveKvar": 5.089426497681833e-14,
+              "lossKW": 2.4258651184159845,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 80.42586511841598,
+          "sourceKvar": 0.8086217061387124,
+          "lossKW": 2.4258651184159845
+        },
+        {
+          "start": 300,
+          "end": 360,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.11253783489184,
+              "angleDeg": -0.6142452555267466,
+              "currentA": 123.78847921267207,
+              "loadingPct": 49.51539168506883,
+              "sendKW": 85.758245765442,
+              "sendKvar": 0.9194152551471602,
+              "receiveKW": 83.0000000000005,
+              "receiveKvar": -4.987130948661218e-15,
+              "lossKW": 2.7582457654414942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 85.758245765442,
+          "sourceKvar": 0.9194152551471602,
+          "lossKW": 2.7582457654414942
+        },
+        {
+          "start": 360,
+          "end": 420,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 392.3455588275243,
+              "angleDeg": -0.3650873952000946,
+              "currentA": 73.57675602524117,
+              "loadingPct": 29.430702410096465,
+              "sendKW": 50.974437024823516,
+              "sendKvar": 0.324812341629066,
+              "receiveKW": 49.9999999999279,
+              "receiveKvar": -2.8060311864145817e-12,
+              "lossKW": 0.9744370248956149,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 50.974437024823516,
+          "sourceKvar": 0.324812341629066,
+          "lossKW": 0.9744370248956149
+        },
+        {
+          "start": 420,
+          "end": 480,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 390.46017306884755,
+              "angleDeg": -0.4548960297517229,
+              "currentA": 91.67571793089745,
+              "loadingPct": 36.670287172358975,
+              "sendKW": 63.5127987060371,
+              "sendKvar": 0.5042662354718397,
+              "receiveKW": 61.99999999957091,
+              "receiveKvar": -1.6888504466046225e-11,
+              "lossKW": 1.512798706466187,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 63.5127987060371,
+          "sourceKvar": 0.5042662354718397,
+          "lossKW": 1.512798706466187
+        },
+        {
+          "start": 480,
+          "end": 540,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 391.40531306968137,
+              "angleDeg": -0.4098808719361401,
+              "currentA": 82.60392486996439,
+              "loadingPct": 33.04156994798576,
+              "sendKW": 57.22821351252216,
+              "sendKvar": 0.40940450422821684,
+              "receiveKW": 55.999999999816076,
+              "receiveKvar": -7.145259481821274e-12,
+              "lossKW": 1.2282135127060847,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 57.22821351252216,
+          "sourceKvar": 0.40940450422821684,
+          "lossKW": 1.2282135127060847
+        },
+        {
+          "start": 540,
+          "end": 600,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 397.78202239121276,
+              "angleDeg": -0.10586808738138463,
+              "currentA": 21.335928924259886,
+              "loadingPct": 8.534371569703953,
+              "sendKW": 14.781939935350596,
+              "sendKvar": 0.027313311783738747,
+              "receiveKW": 14.699999999999601,
+              "receiveKvar": 7.396005485450082e-14,
+              "lossKW": 0.0819399353509942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 14.781939935350596,
+          "sourceKvar": 0.027313311783738747,
+          "lossKW": 0.0819399353509942
+        },
+        {
+          "start": 600,
+          "end": 660,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 660,
+          "end": 720,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 720,
+          "end": 780,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 399.43248348370844,
+              "angleDeg": -0.027094783176442157,
+              "currentA": 5.460499851979573,
+              "loadingPct": 2.184199940791829,
+              "sendKW": 3.7831448483318653,
+              "sendKvar": 0.0017890235181061698,
+              "receiveKW": 3.7777777777778407,
+              "receiveKvar": 9.797059669803891e-14,
+              "lossKW": 0.005367070554024474,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 3.7831448483318653,
+          "sourceKvar": 0.0017890235181061698,
+          "lossKW": 0.005367070554024474
+        },
+        {
+          "start": 780,
+          "end": 840,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 840,
+          "end": 900,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.36631471152606,
+              "angleDeg": -0.26877949995647993,
+              "currentA": 54.16781089844984,
+              "loadingPct": 21.667124359379937,
+              "sendKW": 37.52814731274911,
+              "sendKvar": 0.17604910425150777,
+              "receiveKW": 36.99999999999367,
+              "receiveKvar": -3.0610497904374894e-13,
+              "lossKW": 0.5281473127554461,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 37.52814731274911,
+          "sourceKvar": 0.17604910425150777,
+          "lossKW": 0.5281473127554461
+        },
+        {
+          "start": 900,
+          "end": 960,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 384.84527346199474,
+              "angleDeg": -0.722087306332262,
+              "currentA": 145.5207585313482,
+              "loadingPct": 58.20830341253929,
+              "sendKW": 100.81173240943686,
+              "sendKvar": 1.2705774698122951,
+              "receiveKW": 96.99999999999984,
+              "receiveKvar": -4.3222620488583626e-14,
+              "lossKW": 3.81173240943701,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.81173240943686,
+          "sourceKvar": 1.2705774698122951,
+          "lossKW": 3.81173240943701
+        },
+        {
+          "start": 960,
+          "end": 1020,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.59462607373376,
+              "angleDeg": -0.591306408730882,
+              "currentA": 119.16579443592063,
+              "loadingPct": 47.66631777436825,
+              "sendKW": 82.55608758143795,
+              "sendKvar": 0.8520291938126645,
+              "receiveKW": 80.00000000000001,
+              "receiveKvar": 2.2167251674321872e-14,
+              "lossKW": 2.556087581437938,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 82.55608758143795,
+          "sourceKvar": 0.8520291938126645,
+          "lossKW": 2.556087581437938
+        },
+        {
+          "start": 1020,
+          "end": 1075.327209942306,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 391.56235857164654,
+              "angleDeg": -0.4023999895082433,
+              "currentA": 81.09631610446861,
+              "loadingPct": 32.438526441787445,
+              "sendKW": 56.18379024726971,
+              "sendKvar": 0.3945967491366664,
+              "receiveKW": 54.99999999984085,
+              "receiveKvar": -6.287953907410856e-12,
+              "lossKW": 1.1837902474288662,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 56.18379024726971,
+          "sourceKvar": 0.3945967491366664,
+          "lossKW": 1.1837902474288662
+        },
+        {
+          "start": 1075.327209942306,
+          "end": 1080,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 378.53830184269674,
+              "angleDeg": -1.021738113362032,
+              "currentA": 205.90330215246894,
+              "loadingPct": 82.36132086098758,
+              "sendKW": 142.631310570712,
+              "sendKvar": 2.5437701902374377,
+              "receiveKW": 134.99999999999963,
+              "receiveKvar": -1.3943330033788776e-14,
+              "lossKW": 7.631310570712369,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 142.631310570712,
+          "sourceKvar": 2.5437701902374377,
+          "lossKW": 7.631310570712369
+        },
+        {
+          "start": 1080,
+          "end": 1140,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 375.98316814587474,
+              "angleDeg": -1.1429949160567516,
+              "currentA": 230.33621639371827,
+              "loadingPct": 92.1344865574873,
+              "sendKW": 159.5498590648634,
+              "sendKvar": 3.183286354954462,
+              "receiveKW": 150.00000000000017,
+              "receiveKvar": 3.876647776208834e-14,
+              "lossKW": 9.549859064863247,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 159.5498590648634,
+          "sourceKvar": 3.183286354954462,
+          "lossKW": 9.549859064863247
+        },
+        {
+          "start": 1140,
+          "end": 1200,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 378.53830184269674,
+              "angleDeg": -1.021738113362032,
+              "currentA": 205.90330215246894,
+              "loadingPct": 82.36132086098758,
+              "sendKW": 142.631310570712,
+              "sendKvar": 2.5437701902374377,
+              "receiveKW": 134.99999999999963,
+              "receiveKvar": -1.3943330033788776e-14,
+              "lossKW": 7.631310570712369,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 142.631310570712,
+          "sourceKvar": 2.5437701902374377,
+          "lossKW": 7.631310570712369
+        },
+        {
+          "start": 1200,
+          "end": 1260,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 382.5483369007441,
+              "angleDeg": -0.8312746439815369,
+              "currentA": 167.52361387647622,
+              "loadingPct": 67.00944555059048,
+              "sendKW": 116.05154901712211,
+              "sendKvar": 1.6838496723741159,
+              "receiveKW": 110.99999999999986,
+              "receiveKvar": 3.7659869331348703e-14,
+              "lossKW": 5.051549017122251,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 116.05154901712211,
+          "sourceKvar": 1.6838496723741159,
+          "lossKW": 5.051549017122251
+        },
+        {
+          "start": 1260,
+          "end": 1320,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.055527241427,
+              "angleDeg": -0.9022015410542173,
+              "currentA": 181.81610644597643,
+              "loadingPct": 72.72644257839058,
+              "sendKW": 125.95027738137121,
+              "sendKvar": 1.9834257937904054,
+              "receiveKW": 119.99999999999979,
+              "receiveKvar": -6.505676954786563e-14,
+              "lossKW": 5.950277381371424,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 125.95027738137121,
+          "sourceKvar": 1.9834257937904054,
+          "lossKW": 5.950277381371424
+        },
+        {
+          "start": 1320,
+          "end": 1380,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 384.84527346199474,
+              "angleDeg": -0.7220873063322615,
+              "currentA": 145.5207585313482,
+              "loadingPct": 58.20830341253929,
+              "sendKW": 100.81173240943686,
+              "sendKvar": 1.2705774698122951,
+              "receiveKW": 96.99999999999984,
+              "receiveKvar": -4.235525875059522e-14,
+              "lossKW": 3.81173240943701,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.81173240943686,
+          "sourceKvar": 1.2705774698122951,
+          "lossKW": 3.81173240943701
+        },
+        {
+          "start": 1380,
+          "end": 1440,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.2733791831948,
+              "angleDeg": -0.6065923894202766,
+              "currentA": 122.24625966649387,
+              "loadingPct": 48.89850386659755,
+              "sendKW": 84.68994664044072,
+              "sendKvar": 0.8966488801469552,
+              "receiveKW": 82.0000000000001,
+              "receiveKvar": 8.421261353507797e-14,
+              "lossKW": 2.689946640440616,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 84.68994664044072,
+          "sourceKvar": 0.8966488801469552,
+          "lossKW": 2.689946640440616
+        }
+      ]
+    },
+    "studio": {
+      "totals": {
+        "minV": 375.98316814587474,
+        "maxV": 400.0,
+        "maxLoadingPct": 92.1344865574873,
+        "lossKWh": 62.501563805484146,
+        "sourceKWh": 1680.175965277337,
+        "lowMinutes": 120.0,
+        "highMinutes": 0.0,
+        "ampMinutes": 0.0,
+        "flaggedMinutes": 120.0
+      },
+      "rows": [
+        {
+          "start": 0,
+          "end": 60,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.72059191317305,
+              "angleDeg": -0.8706061879108592,
+              "currentA": 175.4493539118016,
+              "loadingPct": 70.17974156472064,
+              "sendKW": 121.54084564185253,
+              "sendKvar": 1.8469485472842884,
+              "receiveKW": 116.00000000000017,
+              "receiveKvar": 1.6729252171130445e-13,
+              "lossKW": 5.540845641852352,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 121.54084564185253,
+          "sourceKvar": 1.8469485472842884,
+          "lossKW": 5.540845641852352
+        },
+        {
+          "start": 60,
+          "end": 120,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.83471143098535,
+              "angleDeg": -0.2464484463960107,
+              "currentA": 49.66740633382757,
+              "loadingPct": 19.86696253353103,
+              "sendKW": 34.41027017690823,
+              "sendKvar": 0.1480110751157504,
+              "receiveKW": 33.96623695156091,
+              "receiveKvar": -2.3543131599949605e-14,
+              "lossKW": 0.4440332253473206,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 34.41027017690823,
+          "sourceKvar": 0.1480110751157504,
+          "lossKW": 0.4440332253473206
+        },
+        {
+          "start": 120,
+          "end": 180,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 388.39521887763834,
+              "angleDeg": -0.5532058612206053,
+              "currentA": 111.4876499107057,
+              "loadingPct": 44.59505996428228,
+              "sendKW": 77.23730929487039,
+              "sendKvar": 0.7457697649567718,
+              "receiveKW": 75.0000000000002,
+              "receiveKvar": 4.395806660596523e-14,
+              "lossKW": 2.237309294870177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.23730929487039,
+          "sourceKvar": 0.7457697649567718,
+          "lossKW": 2.237309294870177
+        },
+        {
+          "start": 180,
+          "end": 240,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 388.39521887763834,
+              "angleDeg": -0.5532058612206053,
+              "currentA": 111.4876499107057,
+              "loadingPct": 44.59505996428228,
+              "sendKW": 77.23730929487039,
+              "sendKvar": 0.7457697649567718,
+              "receiveKW": 75.0000000000002,
+              "receiveKvar": 4.395806660596523e-14,
+              "lossKW": 2.237309294870177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.23730929487039,
+          "sourceKvar": 0.7457697649567718,
+          "lossKW": 2.237309294870177
+        },
+        {
+          "start": 240,
+          "end": 300,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.9152944378093,
+              "angleDeg": -0.5760466468800717,
+              "currentA": 116.09060442449396,
+              "loadingPct": 46.43624176979758,
+              "sendKW": 80.42586511841598,
+              "sendKvar": 0.8086217061387124,
+              "receiveKW": 78.0,
+              "receiveKvar": 5.089426497681833e-14,
+              "lossKW": 2.4258651184159845,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 80.42586511841598,
+          "sourceKvar": 0.8086217061387124,
+          "lossKW": 2.4258651184159845
+        },
+        {
+          "start": 300,
+          "end": 360,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.11253783489184,
+              "angleDeg": -0.6142452555267466,
+              "currentA": 123.78847921267207,
+              "loadingPct": 49.51539168506883,
+              "sendKW": 85.758245765442,
+              "sendKvar": 0.9194152551471602,
+              "receiveKW": 83.0000000000005,
+              "receiveKvar": -4.987130948661218e-15,
+              "lossKW": 2.7582457654414942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 85.758245765442,
+          "sourceKvar": 0.9194152551471602,
+          "lossKW": 2.7582457654414942
+        },
+        {
+          "start": 360,
+          "end": 420,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 392.3455588275243,
+              "angleDeg": -0.3650873952000946,
+              "currentA": 73.57675602524117,
+              "loadingPct": 29.430702410096465,
+              "sendKW": 50.974437024823516,
+              "sendKvar": 0.324812341629066,
+              "receiveKW": 49.9999999999279,
+              "receiveKvar": -2.8060311864145817e-12,
+              "lossKW": 0.9744370248956149,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 50.974437024823516,
+          "sourceKvar": 0.324812341629066,
+          "lossKW": 0.9744370248956149
+        },
+        {
+          "start": 420,
+          "end": 480,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 390.46017306884755,
+              "angleDeg": -0.4548960297517229,
+              "currentA": 91.67571793089745,
+              "loadingPct": 36.670287172358975,
+              "sendKW": 63.5127987060371,
+              "sendKvar": 0.5042662354718397,
+              "receiveKW": 61.99999999957091,
+              "receiveKvar": -1.6888504466046225e-11,
+              "lossKW": 1.512798706466187,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 63.5127987060371,
+          "sourceKvar": 0.5042662354718397,
+          "lossKW": 1.512798706466187
+        },
+        {
+          "start": 480,
+          "end": 540,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 391.40531306968137,
+              "angleDeg": -0.4098808719361401,
+              "currentA": 82.60392486996439,
+              "loadingPct": 33.04156994798576,
+              "sendKW": 57.22821351252216,
+              "sendKvar": 0.40940450422821684,
+              "receiveKW": 55.999999999816076,
+              "receiveKvar": -7.145259481821274e-12,
+              "lossKW": 1.2282135127060847,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 57.22821351252216,
+          "sourceKvar": 0.40940450422821684,
+          "lossKW": 1.2282135127060847
+        },
+        {
+          "start": 540,
+          "end": 600,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 397.78202239121276,
+              "angleDeg": -0.10586808738138463,
+              "currentA": 21.335928924259886,
+              "loadingPct": 8.534371569703953,
+              "sendKW": 14.781939935350596,
+              "sendKvar": 0.027313311783738747,
+              "receiveKW": 14.699999999999601,
+              "receiveKvar": 7.396005485450082e-14,
+              "lossKW": 0.0819399353509942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 14.781939935350596,
+          "sourceKvar": 0.027313311783738747,
+          "lossKW": 0.0819399353509942
+        },
+        {
+          "start": 600,
+          "end": 660,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 660,
+          "end": 720,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 720,
+          "end": 780,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 399.43248348370844,
+              "angleDeg": -0.027094783176442157,
+              "currentA": 5.460499851979573,
+              "loadingPct": 2.184199940791829,
+              "sendKW": 3.7831448483318653,
+              "sendKvar": 0.0017890235181061698,
+              "receiveKW": 3.7777777777778407,
+              "receiveKvar": 9.797059669803891e-14,
+              "lossKW": 0.005367070554024474,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 3.7831448483318653,
+          "sourceKvar": 0.0017890235181061698,
+          "lossKW": 0.005367070554024474
+        },
+        {
+          "start": 780,
+          "end": 840,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 840,
+          "end": 900,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.36631471152606,
+              "angleDeg": -0.26877949995647993,
+              "currentA": 54.16781089844984,
+              "loadingPct": 21.667124359379937,
+              "sendKW": 37.52814731274911,
+              "sendKvar": 0.17604910425150777,
+              "receiveKW": 36.99999999999367,
+              "receiveKvar": -3.0610497904374894e-13,
+              "lossKW": 0.5281473127554461,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 37.52814731274911,
+          "sourceKvar": 0.17604910425150777,
+          "lossKW": 0.5281473127554461
+        },
+        {
+          "start": 900,
+          "end": 960,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 384.84527346199474,
+              "angleDeg": -0.722087306332262,
+              "currentA": 145.5207585313482,
+              "loadingPct": 58.20830341253929,
+              "sendKW": 100.81173240943686,
+              "sendKvar": 1.2705774698122951,
+              "receiveKW": 96.99999999999984,
+              "receiveKvar": -4.3222620488583626e-14,
+              "lossKW": 3.81173240943701,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.81173240943686,
+          "sourceKvar": 1.2705774698122951,
+          "lossKW": 3.81173240943701
+        },
+        {
+          "start": 960,
+          "end": 1020,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.59462607373376,
+              "angleDeg": -0.591306408730882,
+              "currentA": 119.16579443592063,
+              "loadingPct": 47.66631777436825,
+              "sendKW": 82.55608758143795,
+              "sendKvar": 0.8520291938126645,
+              "receiveKW": 80.00000000000001,
+              "receiveKvar": 2.2167251674321872e-14,
+              "lossKW": 2.556087581437938,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 82.55608758143795,
+          "sourceKvar": 0.8520291938126645,
+          "lossKW": 2.556087581437938
+        },
+        {
+          "start": 1020,
+          "end": 1080,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 390.5816813450679,
+              "angleDeg": -0.4491094732837952,
+              "currentA": 90.5095706153783,
+              "loadingPct": 36.20382824615132,
+              "sendKW": 62.70494357034195,
+              "sendKvar": 0.4915189423636557,
+              "receiveKW": 61.23038674320553,
+              "receiveKvar": -1.5149543475420233e-11,
+              "lossKW": 1.4745568271364238,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 62.70494357034195,
+          "sourceKvar": 0.4915189423636557,
+          "lossKW": 1.4745568271364238
+        },
+        {
+          "start": 1080,
+          "end": 1140,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 375.98316814587474,
+              "angleDeg": -1.1429949160567516,
+              "currentA": 230.33621639371827,
+              "loadingPct": 92.1344865574873,
+              "sendKW": 159.5498590648634,
+              "sendKvar": 3.183286354954462,
+              "receiveKW": 150.00000000000017,
+              "receiveKvar": 3.876647776208834e-14,
+              "lossKW": 9.549859064863247,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 159.5498590648634,
+          "sourceKvar": 3.183286354954462,
+          "lossKW": 9.549859064863247
+        },
+        {
+          "start": 1140,
+          "end": 1200,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 378.53830184269674,
+              "angleDeg": -1.021738113362032,
+              "currentA": 205.90330215246894,
+              "loadingPct": 82.36132086098758,
+              "sendKW": 142.631310570712,
+              "sendKvar": 2.5437701902374377,
+              "receiveKW": 134.99999999999963,
+              "receiveKvar": -1.3943330033788776e-14,
+              "lossKW": 7.631310570712369,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 142.631310570712,
+          "sourceKvar": 2.5437701902374377,
+          "lossKW": 7.631310570712369
+        },
+        {
+          "start": 1200,
+          "end": 1260,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 382.5483369007441,
+              "angleDeg": -0.8312746439815369,
+              "currentA": 167.52361387647622,
+              "loadingPct": 67.00944555059048,
+              "sendKW": 116.05154901712211,
+              "sendKvar": 1.6838496723741159,
+              "receiveKW": 110.99999999999986,
+              "receiveKvar": 3.7659869331348703e-14,
+              "lossKW": 5.051549017122251,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 116.05154901712211,
+          "sourceKvar": 1.6838496723741159,
+          "lossKW": 5.051549017122251
+        },
+        {
+          "start": 1260,
+          "end": 1320,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.055527241427,
+              "angleDeg": -0.9022015410542173,
+              "currentA": 181.81610644597643,
+              "loadingPct": 72.72644257839058,
+              "sendKW": 125.95027738137121,
+              "sendKvar": 1.9834257937904054,
+              "receiveKW": 119.99999999999979,
+              "receiveKvar": -6.505676954786563e-14,
+              "lossKW": 5.950277381371424,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 125.95027738137121,
+          "sourceKvar": 1.9834257937904054,
+          "lossKW": 5.950277381371424
+        },
+        {
+          "start": 1320,
+          "end": 1380,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 384.84527346199474,
+              "angleDeg": -0.7220873063322615,
+              "currentA": 145.5207585313482,
+              "loadingPct": 58.20830341253929,
+              "sendKW": 100.81173240943686,
+              "sendKvar": 1.2705774698122951,
+              "receiveKW": 96.99999999999984,
+              "receiveKvar": -4.235525875059522e-14,
+              "lossKW": 3.81173240943701,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.81173240943686,
+          "sourceKvar": 1.2705774698122951,
+          "lossKW": 3.81173240943701
+        },
+        {
+          "start": 1380,
+          "end": 1440,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.2733791831948,
+              "angleDeg": -0.6065923894202766,
+              "currentA": 122.24625966649387,
+              "loadingPct": 48.89850386659755,
+              "sendKW": 84.68994664044072,
+              "sendKvar": 0.8966488801469552,
+              "receiveKW": 82.0000000000001,
+              "receiveKvar": 8.421261353507797e-14,
+              "lossKW": 2.689946640440616,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 84.68994664044072,
+          "sourceKvar": 0.8966488801469552,
+          "lossKW": 2.689946640440616
+        }
+      ]
+    },
+    "shared": {
+      "totals": {
+        "minV": 381.055527241427,
+        "maxV": 400.0,
+        "maxLoadingPct": 72.72644257839058,
+        "lossKWh": 60.291316619599904,
+        "sourceKWh": 1677.9657180918402,
+        "lowMinutes": 0.0,
+        "highMinutes": 0.0,
+        "ampMinutes": 0.0,
+        "flaggedMinutes": 0.0
+      },
+      "rows": [
+        {
+          "start": 0,
+          "end": 60,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.72059191317305,
+              "angleDeg": -0.8706061879108592,
+              "currentA": 175.4493539118016,
+              "loadingPct": 70.17974156472064,
+              "sendKW": 121.54084564185253,
+              "sendKvar": 1.8469485472842884,
+              "receiveKW": 116.00000000000017,
+              "receiveKvar": 1.6729252171130445e-13,
+              "lossKW": 5.540845641852352,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 121.54084564185253,
+          "sourceKvar": 1.8469485472842884,
+          "lossKW": 5.540845641852352
+        },
+        {
+          "start": 60,
+          "end": 120,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.83471143098535,
+              "angleDeg": -0.2464484463960107,
+              "currentA": 49.66740633382757,
+              "loadingPct": 19.86696253353103,
+              "sendKW": 34.41027017690823,
+              "sendKvar": 0.1480110751157504,
+              "receiveKW": 33.96623695156091,
+              "receiveKvar": -2.3543131599949605e-14,
+              "lossKW": 0.4440332253473206,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 34.41027017690823,
+          "sourceKvar": 0.1480110751157504,
+          "lossKW": 0.4440332253473206
+        },
+        {
+          "start": 120,
+          "end": 180,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 388.39521887763834,
+              "angleDeg": -0.5532058612206053,
+              "currentA": 111.4876499107057,
+              "loadingPct": 44.59505996428228,
+              "sendKW": 77.23730929487039,
+              "sendKvar": 0.7457697649567718,
+              "receiveKW": 75.0000000000002,
+              "receiveKvar": 4.395806660596523e-14,
+              "lossKW": 2.237309294870177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.23730929487039,
+          "sourceKvar": 0.7457697649567718,
+          "lossKW": 2.237309294870177
+        },
+        {
+          "start": 180,
+          "end": 240,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 388.39521887763834,
+              "angleDeg": -0.5532058612206053,
+              "currentA": 111.4876499107057,
+              "loadingPct": 44.59505996428228,
+              "sendKW": 77.23730929487039,
+              "sendKvar": 0.7457697649567718,
+              "receiveKW": 75.0000000000002,
+              "receiveKvar": 4.395806660596523e-14,
+              "lossKW": 2.237309294870177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.23730929487039,
+          "sourceKvar": 0.7457697649567718,
+          "lossKW": 2.237309294870177
+        },
+        {
+          "start": 240,
+          "end": 300,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.9152944378093,
+              "angleDeg": -0.5760466468800717,
+              "currentA": 116.09060442449396,
+              "loadingPct": 46.43624176979758,
+              "sendKW": 80.42586511841598,
+              "sendKvar": 0.8086217061387124,
+              "receiveKW": 78.0,
+              "receiveKvar": 5.089426497681833e-14,
+              "lossKW": 2.4258651184159845,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 80.42586511841598,
+          "sourceKvar": 0.8086217061387124,
+          "lossKW": 2.4258651184159845
+        },
+        {
+          "start": 300,
+          "end": 360,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.11253783489184,
+              "angleDeg": -0.6142452555267466,
+              "currentA": 123.78847921267207,
+              "loadingPct": 49.51539168506883,
+              "sendKW": 85.758245765442,
+              "sendKvar": 0.9194152551471602,
+              "receiveKW": 83.0000000000005,
+              "receiveKvar": -4.987130948661218e-15,
+              "lossKW": 2.7582457654414942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 85.758245765442,
+          "sourceKvar": 0.9194152551471602,
+          "lossKW": 2.7582457654414942
+        },
+        {
+          "start": 360,
+          "end": 420,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 392.3455588275243,
+              "angleDeg": -0.3650873952000946,
+              "currentA": 73.57675602524117,
+              "loadingPct": 29.430702410096465,
+              "sendKW": 50.974437024823516,
+              "sendKvar": 0.324812341629066,
+              "receiveKW": 49.9999999999279,
+              "receiveKvar": -2.8060311864145817e-12,
+              "lossKW": 0.9744370248956149,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 50.974437024823516,
+          "sourceKvar": 0.324812341629066,
+          "lossKW": 0.9744370248956149
+        },
+        {
+          "start": 420,
+          "end": 480,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 390.46017306884755,
+              "angleDeg": -0.4548960297517229,
+              "currentA": 91.67571793089745,
+              "loadingPct": 36.670287172358975,
+              "sendKW": 63.5127987060371,
+              "sendKvar": 0.5042662354718397,
+              "receiveKW": 61.99999999957091,
+              "receiveKvar": -1.6888504466046225e-11,
+              "lossKW": 1.512798706466187,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 63.5127987060371,
+          "sourceKvar": 0.5042662354718397,
+          "lossKW": 1.512798706466187
+        },
+        {
+          "start": 480,
+          "end": 540,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 391.40531306968137,
+              "angleDeg": -0.4098808719361401,
+              "currentA": 82.60392486996439,
+              "loadingPct": 33.04156994798576,
+              "sendKW": 57.22821351252216,
+              "sendKvar": 0.40940450422821684,
+              "receiveKW": 55.999999999816076,
+              "receiveKvar": -7.145259481821274e-12,
+              "lossKW": 1.2282135127060847,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 57.22821351252216,
+          "sourceKvar": 0.40940450422821684,
+          "lossKW": 1.2282135127060847
+        },
+        {
+          "start": 540,
+          "end": 600,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 397.78202239121276,
+              "angleDeg": -0.10586808738138463,
+              "currentA": 21.335928924259886,
+              "loadingPct": 8.534371569703953,
+              "sendKW": 14.781939935350596,
+              "sendKvar": 0.027313311783738747,
+              "receiveKW": 14.699999999999601,
+              "receiveKvar": 7.396005485450082e-14,
+              "lossKW": 0.0819399353509942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 14.781939935350596,
+          "sourceKvar": 0.027313311783738747,
+          "lossKW": 0.0819399353509942
+        },
+        {
+          "start": 600,
+          "end": 660,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 660,
+          "end": 720,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 720,
+          "end": 780,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 399.43248348370844,
+              "angleDeg": -0.027094783176442157,
+              "currentA": 5.460499851979573,
+              "loadingPct": 2.184199940791829,
+              "sendKW": 3.7831448483318653,
+              "sendKvar": 0.0017890235181061698,
+              "receiveKW": 3.7777777777778407,
+              "receiveKvar": 9.797059669803891e-14,
+              "lossKW": 0.005367070554024474,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 3.7831448483318653,
+          "sourceKvar": 0.0017890235181061698,
+          "lossKW": 0.005367070554024474
+        },
+        {
+          "start": 780,
+          "end": 840,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 400.0,
+              "angleDeg": 0.0,
+              "currentA": 0.0,
+              "loadingPct": 0.0,
+              "sendKW": 0.0,
+              "sendKvar": 0.0,
+              "receiveKW": -0.0,
+              "receiveKvar": -0.0,
+              "lossKW": 0.0,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 0.0,
+          "sourceKvar": 0.0,
+          "lossKW": 0.0
+        },
+        {
+          "start": 840,
+          "end": 900,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.36631471152606,
+              "angleDeg": -0.26877949995647993,
+              "currentA": 54.16781089844984,
+              "loadingPct": 21.667124359379937,
+              "sendKW": 37.52814731274911,
+              "sendKvar": 0.17604910425150777,
+              "receiveKW": 36.99999999999367,
+              "receiveKvar": -3.0610497904374894e-13,
+              "lossKW": 0.5281473127554461,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 37.52814731274911,
+          "sourceKvar": 0.17604910425150777,
+          "lossKW": 0.5281473127554461
+        },
+        {
+          "start": 900,
+          "end": 960,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 384.84527346199474,
+              "angleDeg": -0.722087306332262,
+              "currentA": 145.5207585313482,
+              "loadingPct": 58.20830341253929,
+              "sendKW": 100.81173240943686,
+              "sendKvar": 1.2705774698122951,
+              "receiveKW": 96.99999999999984,
+              "receiveKvar": -4.3222620488583626e-14,
+              "lossKW": 3.81173240943701,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.81173240943686,
+          "sourceKvar": 1.2705774698122951,
+          "lossKW": 3.81173240943701
+        },
+        {
+          "start": 960,
+          "end": 1020,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.59462607373376,
+              "angleDeg": -0.591306408730882,
+              "currentA": 119.16579443592063,
+              "loadingPct": 47.66631777436825,
+              "sendKW": 82.55608758143795,
+              "sendKvar": 0.8520291938126645,
+              "receiveKW": 80.00000000000001,
+              "receiveKvar": 2.2167251674321872e-14,
+              "lossKW": 2.556087581437938,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 82.55608758143795,
+          "sourceKvar": 0.8520291938126645,
+          "lossKW": 2.556087581437938
+        },
+        {
+          "start": 1020,
+          "end": 1080,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.81845088368334,
+              "angleDeg": -0.8659567180649512,
+              "currentA": 174.51243867812076,
+              "loadingPct": 69.8049754712483,
+              "sendKW": 120.89195534014019,
+              "sendKvar": 1.8272754752030052,
+              "receiveKW": 115.41012891453093,
+              "receiveKvar": -8.228623182945759e-14,
+              "lossKW": 5.481826425609265,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 120.89195534014019,
+          "sourceKvar": 1.8272754752030052,
+          "lossKW": 5.481826425609265
+        },
+        {
+          "start": 1080,
+          "end": 1140,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.81845088368334,
+              "angleDeg": -0.8659567180649512,
+              "currentA": 174.51243867812076,
+              "loadingPct": 69.8049754712483,
+              "sendKW": 120.89195534014019,
+              "sendKvar": 1.8272754752030052,
+              "receiveKW": 115.41012891453093,
+              "receiveKvar": -8.228623182945759e-14,
+              "lossKW": 5.481826425609265,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 120.89195534014019,
+          "sourceKvar": 1.8272754752030052,
+          "lossKW": 5.481826425609265
+        },
+        {
+          "start": 1140,
+          "end": 1200,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.81845088368334,
+              "angleDeg": -0.8659567180649512,
+              "currentA": 174.51243867812076,
+              "loadingPct": 69.8049754712483,
+              "sendKW": 120.89195534014019,
+              "sendKvar": 1.8272754752030052,
+              "receiveKW": 115.41012891453093,
+              "receiveKvar": -8.228623182945759e-14,
+              "lossKW": 5.481826425609265,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 120.89195534014019,
+          "sourceKvar": 1.8272754752030052,
+          "lossKW": 5.481826425609265
+        },
+        {
+          "start": 1200,
+          "end": 1260,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 382.5483369007441,
+              "angleDeg": -0.8312746439815369,
+              "currentA": 167.52361387647622,
+              "loadingPct": 67.00944555059048,
+              "sendKW": 116.05154901712211,
+              "sendKvar": 1.6838496723741159,
+              "receiveKW": 110.99999999999986,
+              "receiveKvar": 3.7659869331348703e-14,
+              "lossKW": 5.051549017122251,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 116.05154901712211,
+          "sourceKvar": 1.6838496723741159,
+          "lossKW": 5.051549017122251
+        },
+        {
+          "start": 1260,
+          "end": 1320,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 381.055527241427,
+              "angleDeg": -0.9022015410542173,
+              "currentA": 181.81610644597643,
+              "loadingPct": 72.72644257839058,
+              "sendKW": 125.95027738137121,
+              "sendKvar": 1.9834257937904054,
+              "receiveKW": 119.99999999999979,
+              "receiveKvar": -6.505676954786563e-14,
+              "lossKW": 5.950277381371424,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 125.95027738137121,
+          "sourceKvar": 1.9834257937904054,
+          "lossKW": 5.950277381371424
+        },
+        {
+          "start": 1320,
+          "end": 1380,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 384.84527346199474,
+              "angleDeg": -0.7220873063322615,
+              "currentA": 145.5207585313482,
+              "loadingPct": 58.20830341253929,
+              "sendKW": 100.81173240943686,
+              "sendKvar": 1.2705774698122951,
+              "receiveKW": 96.99999999999984,
+              "receiveKvar": -4.235525875059522e-14,
+              "lossKW": 3.81173240943701,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.81173240943686,
+          "sourceKvar": 1.2705774698122951,
+          "lossKW": 3.81173240943701
+        },
+        {
+          "start": 1380,
+          "end": 1440,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 387.2733791831948,
+              "angleDeg": -0.6065923894202766,
+              "currentA": 122.24625966649387,
+              "loadingPct": 48.89850386659755,
+              "sendKW": 84.68994664044072,
+              "sendKvar": 0.8966488801469552,
+              "receiveKW": 82.0000000000001,
+              "receiveKvar": 8.421261353507797e-14,
+              "lossKW": 2.689946640440616,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 84.68994664044072,
+          "sourceKvar": 0.8966488801469552,
+          "lossKW": 2.689946640440616
+        }
+      ]
+    },
+    "campus": {
+      "totals": {
+        "minV": 370.9175467718855,
+        "maxV": 412.8137463987931,
+        "maxLoadingPct": 150.5300075751184,
+        "lossKWh": 116.79925025138171,
+        "sourceKWh": 1734.4736517242304,
+        "lowMinutes": 420.0,
+        "highMinutes": 0.0,
+        "ampMinutes": 540.0,
+        "flaggedMinutes": 660.0
+      },
+      "rows": [
+        {
+          "start": 0,
+          "end": 60,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 393.4277391918292,
+              "angleDeg": -0.27275480934705765,
+              "currentA": 175.68528740769185,
+              "loadingPct": 73.20220308653828,
+              "sendKW": 121.26276669707181,
+              "sendKvar": 10.521174578093095,
+              "receiveKW": 119.31825152374584,
+              "receiveKvar": 9.780406893016536,
+              "lossKW": 1.9445151733259725,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 392.7505958456685,
+              "angleDeg": -0.28608889533972287,
+              "currentA": 8.10009671142614,
+              "loadingPct": 4.909149522076448,
+              "sendKW": 5.409054396209016,
+              "sendKvar": 1.0996661226265305,
+              "receiveKW": 5.399999999999662,
+              "receiveKvar": 1.0965167674232768,
+              "lossKW": 0.009054396209354047,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 381.7825726016061,
+              "angleDeg": -0.8822936318712491,
+              "currentA": 167.64501369425514,
+              "loadingPct": 100.99097210497297,
+              "sendKW": 113.90919712753681,
+              "sendKvar": 8.680740770390441,
+              "receiveKW": 110.62092960540082,
+              "receiveKvar": 7.247393388946541,
+              "lossKW": 3.2882675221359987,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 380.8791190324976,
+              "angleDeg": -0.8953786729768042,
+              "currentA": 13.920942589787428,
+              "loadingPct": 13.920942589787428,
+              "sendKW": 9.020929605398779,
+              "sendKvar": 1.8339231029113252,
+              "receiveKW": 8.999999999999257,
+              "receiveKvar": 1.8275279457059155,
+              "lossKW": 0.020929605399521573,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 121.26276669707181,
+          "sourceKvar": 10.521174578093095,
+          "lossKW": 5.262766697070846
+        },
+        {
+          "start": 60,
+          "end": 120,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 398.0438844155292,
+              "angleDeg": -0.041696035366146654,
+              "currentA": 50.80675269551666,
+              "loadingPct": 21.169480289798607,
+              "sendKW": 34.37465202310541,
+              "sendKvar": 7.577587718584411,
+              "receiveKW": 34.21202847757922,
+              "receiveKvar": 7.515635891717286,
+              "lossKW": 0.1626235455261943,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 397.4490959589484,
+              "angleDeg": -0.053272610340175795,
+              "currentA": 7.114969141773739,
+              "loadingPct": 4.312102510165902,
+              "sendKW": 4.806985944452772,
+              "sendKvar": 0.9771114647659654,
+              "receiveKW": 4.800000000000174,
+              "receiveKvar": 0.9746815710433224,
+              "lossKW": 0.006985944452597877,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 394.88402977888165,
+              "angleDeg": -0.1309610743445057,
+              "currentA": 43.69280403547975,
+              "loadingPct": 26.320966286433585,
+              "sendKW": 29.405042533129098,
+              "sendKvar": 6.538524426952424,
+              "receiveKW": 29.181682381564606,
+              "receiveKvar": 6.4411623096038,
+              "lossKW": 0.22336015156449243,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 394.10791758203834,
+              "angleDeg": -0.14182886093925487,
+              "currentA": 11.958814354381635,
+              "loadingPct": 11.958814354381635,
+              "sendKW": 8.015445430001238,
+              "sendKvar": 1.6291887220175307,
+              "receiveKW": 7.999999999998881,
+              "receiveKvar": 1.6244692850723665,
+              "lossKW": 0.015445430002355987,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 34.37465202310541,
+          "sourceKvar": 7.577587718584411,
+          "lossKW": 0.4084150715456406
+        },
+        {
+          "start": 120,
+          "end": 180,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.5905051094093,
+              "angleDeg": -0.08477165278713478,
+              "currentA": 114.29229036035743,
+              "loadingPct": 47.62178765014893,
+              "sendKW": 77.06204638338576,
+              "sendKvar": 18.20852197177736,
+              "receiveKW": 76.23909454232934,
+              "receiveKvar": 17.89501650851777,
+              "lossKW": 0.8229518410564213,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 394.18489937404513,
+              "angleDeg": -0.11229859774927511,
+              "currentA": 16.81379841706414,
+              "loadingPct": 10.190180858826752,
+              "sendKW": 11.28901312677514,
+              "sendKvar": 2.297979715358472,
+              "receiveKW": 11.250000000000206,
+              "receiveKvar": 2.2844099321324074,
+              "lossKW": 0.0390131267749335,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 388.51904396315774,
+              "angleDeg": -0.26962630191256004,
+              "currentA": 97.48720528890536,
+              "loadingPct": 58.727232101750204,
+              "sendKW": 64.95008141555377,
+              "sendKvar": 15.59703679315908,
+              "receiveKW": 63.83814205773394,
+              "receiveKvar": 15.112345278211983,
+              "lossKW": 1.1119393578198218,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 386.66499253902793,
+              "angleDeg": -0.29601329868558673,
+              "currentA": 28.567991952606924,
+              "loadingPct": 28.567991952606924,
+              "sendKW": 18.838142057734157,
+              "sendKvar": 3.8342821823065876,
+              "receiveKW": 18.750000000000103,
+              "receiveKvar": 3.8073498868878475,
+              "lossKW": 0.08814205773405304,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.06204638338576,
+          "sourceKvar": 18.20852197177736,
+          "lossKW": 2.0620463833852294
+        },
+        {
+          "start": 180,
+          "end": 240,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.5905051094093,
+              "angleDeg": -0.08477165278713478,
+              "currentA": 114.29229036035743,
+              "loadingPct": 47.62178765014893,
+              "sendKW": 77.06204638338576,
+              "sendKvar": 18.20852197177736,
+              "receiveKW": 76.23909454232934,
+              "receiveKvar": 17.89501650851777,
+              "lossKW": 0.8229518410564213,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 394.18489937404513,
+              "angleDeg": -0.11229859774927511,
+              "currentA": 16.81379841706414,
+              "loadingPct": 10.190180858826752,
+              "sendKW": 11.28901312677514,
+              "sendKvar": 2.297979715358472,
+              "receiveKW": 11.250000000000206,
+              "receiveKvar": 2.2844099321324074,
+              "lossKW": 0.0390131267749335,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 388.51904396315774,
+              "angleDeg": -0.26962630191256004,
+              "currentA": 97.48720528890536,
+              "loadingPct": 58.727232101750204,
+              "sendKW": 64.95008141555377,
+              "sendKvar": 15.59703679315908,
+              "receiveKW": 63.83814205773394,
+              "receiveKvar": 15.112345278211983,
+              "lossKW": 1.1119393578198218,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 386.66499253902793,
+              "angleDeg": -0.29601329868558673,
+              "currentA": 28.567991952606924,
+              "loadingPct": 28.567991952606924,
+              "sendKW": 18.838142057734157,
+              "sendKvar": 3.8342821823065876,
+              "receiveKW": 18.750000000000103,
+              "receiveKvar": 3.8073498868878475,
+              "lossKW": 0.08814205773405304,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 77.06204638338576,
+          "sourceKvar": 18.20852197177736,
+          "lossKW": 2.0620463833852294
+        },
+        {
+          "start": 240,
+          "end": 300,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.40860740748775,
+              "angleDeg": -0.08818513463816573,
+              "currentA": 119.00455710029973,
+              "loadingPct": 49.5852321251249,
+              "sendKW": 80.23582656724938,
+              "sendKvar": 18.974001901991056,
+              "receiveKW": 79.34361523677914,
+              "receiveKvar": 18.63411187133573,
+              "lossKW": 0.8922113304702245,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 393.94588858317917,
+              "angleDeg": -0.11684370397628284,
+              "currentA": 17.4969594920781,
+              "loadingPct": 10.604217873986727,
+              "sendKW": 11.742247815622097,
+              "sendKvar": 2.3904812218082006,
+              "receiveKW": 11.699999999999593,
+              "receiveKvar": 2.375786329417765,
+              "lossKW": 0.04224781562250403,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 388.0447607802194,
+              "angleDeg": -0.28076499665292465,
+              "currentA": 101.51672786979896,
+              "loadingPct": 61.15465534325239,
+              "sendKW": 67.60136742115573,
+              "sendKvar": 16.24363064952841,
+              "receiveKW": 66.395606834781,
+              "receiveKvar": 15.718042701621478,
+              "lossKW": 1.2057605863747267,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 386.11379282838226,
+              "angleDeg": -0.308280238229211,
+              "currentA": 29.7531253853031,
+              "loadingPct": 29.753125385303097,
+              "sendKW": 19.5956068347804,
+              "sendKvar": 3.9888570818796647,
+              "receiveKW": 19.499999999999496,
+              "receiveKvar": 3.959643882363276,
+              "lossKW": 0.09560683478090568,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 80.23582656724938,
+          "sourceKvar": 18.974001901991056,
+          "lossKW": 2.235826567248361
+        },
+        {
+          "start": 300,
+          "end": 360,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.1044350544878,
+              "angleDeg": -0.0938782039242742,
+              "currentA": 126.88405760518354,
+              "loadingPct": 52.868357335493144,
+              "sendKW": 85.54215965428202,
+              "sendKvar": 20.25659589792861,
+              "receiveKW": 84.52788711759763,
+              "receiveKvar": 19.870206360144078,
+              "lossKW": 1.0142725366844019,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 393.54636861694684,
+              "angleDeg": -0.12442832076963972,
+              "currentA": 18.637460628073306,
+              "loadingPct": 11.295430683680792,
+              "sendKW": 12.497934981536083,
+              "sendKvar": 2.544753361949266,
+              "receiveKW": 12.450000000000593,
+              "receiveKvar": 2.528080324893443,
+              "lossKW": 0.04793498153549125,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 387.2515326966033,
+              "angleDeg": -0.29939422771734037,
+              "currentA": 108.25643511927817,
+              "loadingPct": 65.21471995137239,
+              "sendKW": 72.0299521360611,
+              "sendKvar": 17.32545299819569,
+              "receiveKW": 70.65877581392716,
+              "receiveKvar": 16.727760755214227,
+              "lossKW": 1.3711763221339324,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 385.19186356981993,
+              "angleDeg": -0.3288034616530621,
+              "currentA": 31.736153867339695,
+              "loadingPct": 31.736153867339695,
+              "sendKW": 20.85877581392822,
+              "sendKvar": 4.246704262411149,
+              "receiveKW": 20.750000000000743,
+              "receiveKvar": 4.2134672081555316,
+              "lossKW": 0.10877581392747596,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 85.54215965428202,
+          "sourceKvar": 20.25659589792861,
+          "lossKW": 2.5421596542813014
+        },
+        {
+          "start": 360,
+          "end": 420,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 397.06080206324145,
+              "angleDeg": -0.04759016250843753,
+              "currentA": 75.99052464978519,
+              "loadingPct": 31.66271860407716,
+              "sendKW": 50.98173327796296,
+              "sendKvar": 13.139695335830925,
+              "receiveKW": 50.61793600826034,
+              "receiveKvar": 13.001105899753737,
+              "lossKW": 0.3637972697026204,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 396.52917842393833,
+              "angleDeg": -0.042837259266604706,
+              "currentA": 6.314182909977838,
+              "loadingPct": 3.826777521198689,
+              "sendKW": 4.005501909002552,
+              "sendKvar": 1.6771476577098057,
+              "receiveKW": 3.999999999999301,
+              "receiveKvar": 1.6752339502304137,
+              "lossKW": 0.005501909003250913,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 391.9986127413252,
+              "angleDeg": -0.1767158283933345,
+              "currentA": 69.74868856320111,
+              "loadingPct": 42.01728226698862,
+              "sendKW": 46.612434099245476,
+              "sendKvar": 11.323958242078106,
+              "receiveKW": 46.04324319115995,
+              "receiveKvar": 11.075849384707492,
+              "lossKW": 0.5691909080855206,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 390.69909783134693,
+              "angleDeg": -0.19363891356837856,
+              "currentA": 20.009995480586095,
+              "loadingPct": 20.009995480586092,
+              "sendKW": 13.293243191221752,
+              "sendKvar": 2.8052697810572105,
+              "receiveKW": 13.249999999955378,
+              "receiveKvar": 2.7920565837258184,
+              "lossKW": 0.04324319126637437,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 50.98173327796296,
+          "sourceKvar": 13.139695335830925,
+          "lossKW": 0.9817332780577663
+        },
+        {
+          "start": 420,
+          "end": 480,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 396.209544619802,
+              "angleDeg": -0.024069682589880532,
+              "currentA": 97.4781729342462,
+              "loadingPct": 40.61590538926926,
+              "sendKW": 64.10444593692155,
+              "sendKvar": 21.250346501827444,
+              "receiveKW": 63.50582030240982,
+              "receiveKvar": 21.02229864106107,
+              "lossKW": 0.5986256345117263,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 397.1318822578509,
+              "angleDeg": 0.07268013603738563,
+              "currentA": 13.512864789556934,
+              "loadingPct": 8.1896150239739,
+              "sendKW": -8.874801542954314,
+              "sendKvar": 2.6891390010804868,
+              "receiveKW": -8.899999999999588,
+              "receiveKvar": 2.680374320369086,
+              "lossKW": 0.02519845704527547,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 388.30048629839,
+              "angleDeg": -0.21604268644793873,
+              "currentA": 108.80257640454407,
+              "loadingPct": 65.54372072562896,
+              "sendKW": 72.3806218453659,
+              "sendKvar": 18.333159639981904,
+              "receiveKW": 70.99557577139069,
+              "receiveKvar": 17.729421607736295,
+              "lossKW": 1.385046073975202,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 386.3656626814321,
+              "angleDeg": -0.23612235099451276,
+              "currentA": 29.748291483637015,
+              "loadingPct": 29.74829148363701,
+              "sendKW": 19.495575771388292,
+              "sendKvar": 4.496494241872403,
+              "receiveKW": 19.399999999999185,
+              "receiveKvar": 4.4672905339479545,
+              "lossKW": 0.09557577138910589,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 64.10444593692155,
+          "sourceKvar": 21.250346501827444,
+          "lossKW": 2.1044459369213095
+        },
+        {
+          "start": 480,
+          "end": 540,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 396.33149890382236,
+              "angleDeg": 0.04099384640758607,
+              "currentA": 94.53395996795155,
+              "loadingPct": 39.38914998664648,
+              "sendKW": 59.2254440037463,
+              "sendKvar": 27.963336432296426,
+              "receiveKW": 58.6624338197513,
+              "receiveKvar": 27.748856362203096,
+              "lossKW": 0.5630101839949955,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 399.9714211068375,
+              "angleDeg": 0.2894937537061509,
+              "currentA": 47.75885130189981,
+              "loadingPct": 28.94475836478776,
+              "sendKW": -32.58523471288092,
+              "sendKvar": 3.612245474064737,
+              "receiveKW": -32.90000000000034,
+              "receiveKvar": 3.502761895936242,
+              "lossKW": 0.3147652871194201,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 386.3202663886968,
+              "angleDeg": -0.1872315131159052,
+              "currentA": 137.49543104739934,
+              "loadingPct": 82.82857292012008,
+              "sendKW": 91.24766853263002,
+              "sendKvar": 24.136610888137916,
+              "receiveKW": 89.03578428623754,
+              "receiveKvar": 23.172456216633506,
+              "lossKW": 2.211884246392473,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 384.0108969800271,
+              "angleDeg": -0.20313759234754697,
+              "currentA": 35.45788924345514,
+              "loadingPct": 35.45788924345514,
+              "sendKW": 22.985784286236846,
+              "sendKvar": 5.879426136244289,
+              "receiveKW": 22.849999999999927,
+              "receiveKvar": 5.837936493227454,
+              "lossKW": 0.1357842862369195,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 59.2254440037463,
+          "sourceKvar": 27.963336432296426,
+          "lossKW": 3.2254440037438084
+        },
+        {
+          "start": 540,
+          "end": 600,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 398.4054639615346,
+              "angleDeg": 0.18198671618761872,
+              "currentA": 52.33994651546539,
+              "loadingPct": 21.80831104811058,
+              "sendKW": 18.537773499930132,
+              "sendKvar": 31.16563097807168,
+              "receiveKW": 18.365186889851902,
+              "receiveKvar": 31.099883698041875,
+              "lossKW": 0.17258661007822987,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 406.36066079544247,
+              "angleDeg": 0.651743648124071,
+              "currentA": 102.09155531476775,
+              "loadingPct": 61.873669887738025,
+              "sendKW": -70.31166937801052,
+              "sendKvar": 4.399015196169534,
+              "receiveKW": -71.7499999999997,
+              "receiveKvar": 3.8987262841733004,
+              "lossKW": 1.4383306219891838,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 388.58729967314133,
+              "angleDeg": 0.009460052817961475,
+              "currentA": 134.20530080883736,
+              "loadingPct": 80.84656675231166,
+              "sendKW": 88.67685626786242,
+              "sendKvar": 26.700868501872563,
+              "receiveKW": 86.56956192433513,
+              "receiveKvar": 25.782304300847848,
+              "lossKW": 2.1072943435272857,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 386.41794740926423,
+              "angleDeg": 0.00931642028004801,
+              "currentA": 33.27243385985645,
+              "loadingPct": 33.27243385985644,
+              "sendKW": 21.419561924336662,
+              "sendKvar": 6.534409950502285,
+              "receiveKW": 21.300000000001145,
+              "receiveKvar": 6.497877140288654,
+              "lossKW": 0.11956192433551852,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 18.537773499930132,
+          "sourceKvar": 31.16563097807168,
+          "lossKW": 3.837773499930218
+        },
+        {
+          "start": 600,
+          "end": 660,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 399.0546779769636,
+              "angleDeg": 0.23083767575641878,
+              "currentA": 47.958928318981556,
+              "loadingPct": 19.982886799575645,
+              "sendKW": 5.590392566883651,
+              "sendKvar": 32.753255373941585,
+              "receiveKW": 5.4454888621368225,
+              "receiveKvar": 32.69805396260946,
+              "lossKW": 0.14490370474682865,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 409.9114568960109,
+              "angleDeg": 0.8468114554122685,
+              "currentA": 138.63927239909066,
+              "loadingPct": 84.02380145399432,
+              "sendKW": -95.69752299651415,
+              "sendKvar": 4.943162177418032,
+              "receiveKW": -98.35000000000034,
+              "receiveKvar": 4.020561480553273,
+              "lossKW": 2.652477003486184,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 387.990779902363,
+              "angleDeg": -0.004885860816895544,
+              "currentA": 151.74280339597394,
+              "loadingPct": 91.41132734697224,
+              "sendKW": 101.14301185864876,
+              "sendKvar": 27.75489178519208,
+              "receiveKW": 98.44898408789989,
+              "receiveKvar": 26.580571987686152,
+              "lossKW": 2.694027770748883,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 386.01855988791715,
+              "angleDeg": 0.007024464519457836,
+              "currentA": 30.27407029790893,
+              "loadingPct": 30.274070297908928,
+              "sendKW": 19.198984087900016,
+              "sendKvar": 6.731180938891413,
+              "receiveKW": 19.10000000000052,
+              "receiveKvar": 6.700935800922123,
+              "lossKW": 0.09898408789949659,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 5.590392566883651,
+          "sourceKvar": 32.753255373941585,
+          "lossKW": 5.590392566881392
+        },
+        {
+          "start": 660,
+          "end": 720,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 398.64514479902573,
+              "angleDeg": 0.3360700406677554,
+              "currentA": 69.51828612158693,
+              "loadingPct": 28.965952550661218,
+              "sendKW": 7.833630762684507,
+              "sendKvar": 47.52235726065868,
+              "receiveKW": 7.529164860051691,
+              "receiveKvar": 47.40637025013189,
+              "lossKW": 0.30446590263281603,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 411.04792287919463,
+              "angleDeg": 1.0631730161232502,
+              "currentA": 159.1405153031894,
+              "loadingPct": 96.44879715344811,
+              "sendKW": -109.65505290168713,
+              "sendKvar": 7.063723199585705,
+              "receiveKW": -113.15000000000025,
+              "receiveKvar": 5.848089426259396,
+              "lossKW": 3.4949470983131197,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 385.4618941409063,
+              "angleDeg": 0.1799246344490619,
+              "currentA": 179.49147934918886,
+              "loadingPct": 108.12739719830653,
+              "sendKW": 117.18421776173882,
+              "sendKvar": 40.34264705054619,
+              "receiveKW": 113.41480639614048,
+              "receiveKvar": 38.69957030143921,
+              "lossKW": 3.7694113655983434,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 382.23346114002663,
+              "angleDeg": 0.18248553295921552,
+              "currentA": 49.51677569642418,
+              "loadingPct": 49.51677569642418,
+              "sendKW": 31.56480639614026,
+              "sendKvar": 9.827728775919443,
+              "receiveKW": 31.3000000000003,
+              "receiveKvar": 9.746815710432232,
+              "lossKW": 0.2648063961399605,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 7.833630762684507,
+          "sourceKvar": 47.52235726065868,
+          "lossKW": 7.83363076268424
+        },
+        {
+          "start": 720,
+          "end": 780,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 398.414686345925,
+              "angleDeg": 0.2820330621346743,
+              "currentA": 64.8667528623162,
+              "loadingPct": 27.027813692631753,
+              "sendKW": 14.022767228968114,
+              "sendKvar": 42.69725869601659,
+              "receiveKW": 13.757682404473362,
+              "receiveKvar": 42.59627400097097,
+              "lossKW": 0.26508482449475074,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 412.8137463987931,
+              "angleDeg": 1.0956937317228357,
+              "currentA": 183.84029424288585,
+              "loadingPct": 111.41836014720354,
+              "sendKW": -126.68597897735087,
+              "sendKvar": 6.70888763067326,
+              "receiveKW": -131.34999999999977,
+              "receiveKvar": 5.0866194488823515,
+              "lossKW": 4.664021022648901,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B3",
+              "voltageV": 383.1436844538961,
+              "angleDeg": -0.08878139934856938,
+              "currentA": 210.05890831973306,
+              "loadingPct": 126.54151103598377,
+              "sendKW": 140.44366138182158,
+              "sendKvar": 35.88738637029792,
+              "receiveKW": 135.28106622097764,
+              "receiveKvar": 33.63702437710954,
+              "lossKW": 5.162595160843941,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 380.69060922705916,
+              "angleDeg": -0.06978987452909764,
+              "currentA": 37.674095039430156,
+              "loadingPct": 37.674095039430156,
+              "sendKW": 23.503288443200955,
+              "sendKvar": 8.524537216892087,
+              "receiveKW": 23.350000000000634,
+              "receiveKvar": 8.477699081469765,
+              "lossKW": 0.15328844320032162,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 14.022767228968114,
+          "sourceKvar": 42.69725869601659,
+          "lossKW": 10.244989451187914
+        },
+        {
+          "start": 780,
+          "end": 840,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 398.680240648977,
+              "angleDeg": 0.295988876760249,
+              "currentA": 62.919318473176524,
+              "loadingPct": 26.216382697156888,
+              "sendKW": 8.990211365222933,
+              "sendKvar": 42.654655143730125,
+              "receiveKW": 8.740804405083809,
+              "receiveKvar": 42.55964296843902,
+              "lossKW": 0.24940696013912508,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 412.30623628466924,
+              "angleDeg": 1.0714850472891269,
+              "currentA": 174.1358731086159,
+              "loadingPct": 105.53689279310055,
+              "sendKW": -120.06538428214303,
+              "sendKvar": 6.603055557630785,
+              "receiveKW": -124.24999999999844,
+              "receiveKvar": 5.147537047072393,
+              "lossKW": 4.184615717855403,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B3",
+              "voltageV": 384.5519223477373,
+              "angleDeg": 0.0017233988683055916,
+              "currentA": 193.66266497643522,
+              "loadingPct": 116.66425600990074,
+              "sendKW": 128.80618868722905,
+              "sendKvar": 35.956587410808694,
+              "receiveKW": 124.41807703395337,
+              "receiveKvar": 34.043820792714165,
+              "lossKW": 4.388111653275669,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 381.98170408734524,
+              "angleDeg": 0.01642931363194459,
+              "currentA": 39.449573291749985,
+              "loadingPct": 39.449573291749985,
+              "sendKW": 24.818077033954157,
+              "sendKvar": 8.63058528327265,
+              "receiveKW": 24.65000000000083,
+              "receiveKvar": 8.579228411786914,
+              "lossKW": 0.16807703395332538,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 8.990211365222933,
+          "sourceKvar": 42.654655143730125,
+          "lossKW": 8.990211365223523
+        },
+        {
+          "start": 840,
+          "end": 900,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 396.66060879875596,
+              "angleDeg": 0.22117195495036054,
+              "currentA": 94.45268244515036,
+              "loadingPct": 39.355284352145986,
+              "sendKW": 45.89295852530739,
+              "sendKvar": 46.64830955045352,
+              "receiveKW": 45.33091604437907,
+              "receiveKvar": 46.43419812914749,
+              "lossKW": 0.5620424809283167,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 407.558136705435,
+              "angleDeg": 0.8735270903062291,
+              "currentA": 140.1201030540022,
+              "loadingPct": 84.92127457818313,
+              "sendKW": -96.04055722737782,
+              "sendKvar": 6.607751509122789,
+              "receiveKW": -98.74999999999908,
+              "receiveKvar": 5.665336631689317,
+              "lossKW": 2.709442772621251,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 381.0600010314708,
+              "angleDeg": -0.10106410244919384,
+              "currentA": 213.77942272495332,
+              "loadingPct": 128.78278477406826,
+              "sendKW": 141.3714732717578,
+              "sendKvar": 39.82644662002514,
+              "receiveKW": 136.02438120682592,
+              "receiveKvar": 37.49566289941382,
+              "lossKW": 5.347092064931863,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 377.7737357560836,
+              "angleDeg": -0.1041207652822896,
+              "currentA": 50.40403485704199,
+              "loadingPct": 50.40403485704199,
+              "sendKW": 31.874381206826214,
+              "sendKvar": 9.526066421566764,
+              "receiveKW": 31.600000000000268,
+              "receiveKvar": 9.442227719481059,
+              "lossKW": 0.27438120682594935,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 45.89295852530739,
+          "sourceKvar": 46.64830955045352,
+          "lossKW": 8.89295852530738
+        },
+        {
+          "start": 900,
+          "end": 960,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 393.32020921156277,
+              "angleDeg": 0.07950010039339035,
+              "currentA": 172.19702983903855,
+              "loadingPct": 71.74876243293274,
+              "sendKW": 107.65749191256724,
+              "sendKvar": 51.40755427056565,
+              "receiveKW": 105.78942743618788,
+              "receiveKvar": 50.69591066051637,
+              "lossKW": 1.8680644763793552,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 399.92172959301405,
+              "angleDeg": 0.5307483832832822,
+              "currentA": 86.5756115462237,
+              "loadingPct": 52.470067603771945,
+              "sendKW": -58.61564356098608,
+              "sendKvar": 6.542912369006501,
+              "receiveKW": -59.650000000001235,
+              "receiveKvar": 6.183136216305582,
+              "lossKW": 1.0343564390151578,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 375.1200318086377,
+              "angleDeg": -0.33715527483518654,
+              "currentA": 249.87981257469653,
+              "loadingPct": 150.5300075751184,
+              "sendKW": 164.40507099717396,
+              "sendKvar": 44.15299829151074,
+              "receiveKW": 157.0996002714872,
+              "receiveKvar": 40.96856233416011,
+              "lossKW": 7.305470725686769,
+              "low": true,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 370.9175467718855,
+              "angleDeg": -0.36625305631716293,
+              "currentA": 64.52104677333719,
+              "loadingPct": 64.52104677333718,
+              "sendKW": 40.59960027148768,
+              "sendKvar": 10.442604887907736,
+              "receiveKW": 40.15000000000115,
+              "receiveKvar": 10.305227027175743,
+              "lossKW": 0.4496002714865291,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 107.65749191256724,
+          "sourceKvar": 51.40755427056565,
+          "lossKW": 10.657491912567812
+        },
+        {
+          "start": 960,
+          "end": 1020,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.8102400091682,
+              "angleDeg": 0.02320582786136326,
+              "currentA": 133.3981226520485,
+              "loadingPct": 55.582551105020215,
+              "sendKW": 85.31199803417877,
+              "sendKvar": 35.545623815315786,
+              "receiveKW": 84.19090930917204,
+              "receiveKvar": 35.118542396265596,
+              "lossKW": 1.1210887250067274,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 398.41687674025053,
+              "angleDeg": 0.28785404923136804,
+              "currentA": 47.9539173738415,
+              "loadingPct": 29.062980226570605,
+              "sendKW": -32.482658209573124,
+              "sendKvar": 4.496446822886747,
+              "receiveKW": -32.79999999999975,
+              "receiveKvar": 4.386067069694882,
+              "lossKW": 0.31734179042661875,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 381.9717184440239,
+              "angleDeg": -0.27663169234522833,
+              "currentA": 176.39608397619358,
+              "loadingPct": 106.26270119047805,
+              "sendKW": 116.67356751874604,
+              "sendKvar": 30.622095573379067,
+              "receiveKW": 113.0330448410161,
+              "receiveKvar": 29.03520107283011,
+              "lossKW": 3.640522677729935,
+              "low": false,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 378.94748755992225,
+              "angleDeg": -0.3013459351499193,
+              "currentA": 46.452369175273176,
+              "loadingPct": 46.452369175273176,
+              "sendKW": 29.833044841015862,
+              "sendKvar": 7.381319928690077,
+              "receiveKW": 29.600000000000307,
+              "receiveKvar": 7.3101117828242135,
+              "lossKW": 0.2330448410155575,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 85.31199803417877,
+          "sourceKvar": 35.545623815315786,
+          "lossKW": 5.311998034178838
+        },
+        {
+          "start": 1020,
+          "end": 1080,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.8960644408259,
+              "angleDeg": 0.10813502266957012,
+              "currentA": 107.1883425184226,
+              "loadingPct": 44.66180938267609,
+              "sendKW": 63.54061089392449,
+              "sendKvar": 38.43792837437121,
+              "receiveKW": 62.81678242529814,
+              "receiveKvar": 38.16218419584688,
+              "lossKW": 0.7238284686263419,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 395.539124049156,
+              "angleDeg": 0.18328140854949684,
+              "currentA": 7.467106544607413,
+              "loadingPct": 4.525519117943886,
+              "sendKW": 1.3576945598612042,
+              "sendKvar": 4.937001822053411,
+              "receiveKW": 1.3500000000007082,
+              "receiveKvar": 4.934325453406282,
+              "lossKW": 0.007694559860496001,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 388.4154957316709,
+              "angleDeg": 0.20164976633056553,
+              "currentA": 101.88692949133085,
+              "loadingPct": 61.3776683682716,
+              "sendKW": 61.459087865439585,
+              "sendKvar": 33.22518237379392,
+              "receiveKW": 60.24451713650253,
+              "receiveKvar": 32.69575410733418,
+              "lossKW": 1.2145707289370546,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 384.64235268753305,
+              "angleDeg": 0.15572890795602787,
+              "currentA": 58.065288358201926,
+              "loadingPct": 58.065288358201926,
+              "sendKW": 38.164130392908994,
+              "sendKvar": 8.33513782017741,
+              "receiveKW": 37.79999999999991,
+              "receiveKvar": 8.223875755677414,
+              "lossKW": 0.36413039290908444,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 63.54061089392449,
+          "sourceKvar": 38.43792837437121,
+          "lossKW": 2.310224150332977
+        },
+        {
+          "start": 1080,
+          "end": 1140,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 390.8578850006322,
+              "angleDeg": -0.16163232648803053,
+              "currentA": 236.61873556665088,
+              "loadingPct": 98.59113981943788,
+              "sendKW": 159.07960011286892,
+              "sendKvar": 39.59956209463478,
+              "receiveKW": 155.5523292735358,
+              "receiveKvar": 38.25583987012692,
+              "lossKW": 3.52727083933313,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 388.41316184115817,
+              "angleDeg": -0.19440210088831317,
+              "currentA": 29.101043682288314,
+              "loadingPct": 17.636996171083823,
+              "sendKW": 19.11686816258896,
+              "sendKvar": 4.76176365542346,
+              "receiveKW": 18.999999999999975,
+              "receiveKvar": 4.721113859740335,
+              "lossKW": 0.11686816258898655,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 375.7964307253519,
+              "angleDeg": -0.5568363710622192,
+              "currentA": 207.51783819155511,
+              "loadingPct": 125.01074589852716,
+              "sendKW": 136.4354611109473,
+              "sendKvar": 33.494076214703675,
+              "receiveKW": 131.39701369032682,
+              "receiveKvar": 31.297829903151158,
+              "lossKW": 5.038447420620484,
+              "low": true,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 371.8604885407243,
+              "angleDeg": -0.6132052695513455,
+              "currentA": 60.630460069232555,
+              "loadingPct": 60.63046006923255,
+              "sendKW": 38.64701369032609,
+              "sendKvar": 7.989832838278633,
+              "receiveKW": 38.24999999999976,
+              "receiveKvar": 7.868523099567806,
+              "lossKW": 0.39701369032633244,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 159.07960011286892,
+          "sourceKvar": 39.59956209463478,
+          "lossKW": 9.079600112868933
+        },
+        {
+          "start": 1140,
+          "end": 1200,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 391.8621311964919,
+              "angleDeg": -0.15338107441675944,
+              "currentA": 210.84177848886574,
+              "loadingPct": 87.85074103702739,
+              "sendKW": 142.03315286616646,
+              "sendKvar": 34.12661943326923,
+              "receiveKW": 139.23253476611654,
+              "receiveKvar": 33.05971729991688,
+              "lossKW": 2.8006181000499177,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 389.3002251314894,
+              "angleDeg": -0.2040286254582637,
+              "currentA": 30.644579727116238,
+              "loadingPct": 18.572472561888627,
+              "sendKW": 20.379594456797523,
+              "sendKvar": 4.157014210637828,
+              "receiveKW": 20.249999999999606,
+              "receiveKvar": 4.111937877838551,
+              "lossKW": 0.12959445679791917,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 378.78630126432614,
+              "angleDeg": -0.49820102480845385,
+              "currentA": 180.2154474968402,
+              "loadingPct": 108.56352258845796,
+              "sendKW": 118.8529403093173,
+              "sendKvar": 28.90270308927971,
+              "receiveKW": 115.05306022988839,
+              "receiveKvar": 27.246345105938897,
+              "lossKW": 3.799880079428913,
+              "low": true,
+              "high": false,
+              "overloaded": true
+            },
+            {
+              "id": "B4",
+              "voltageV": 375.34832113998607,
+              "angleDeg": -0.5483868341842825,
+              "currentA": 52.97275941181768,
+              "loadingPct": 52.97275941181767,
+              "sendKW": 34.053060229889134,
+              "sendKvar": 6.945831533307917,
+              "receiveKW": 33.750000000001286,
+              "receiveKvar": 6.853229796397742,
+              "lossKW": 0.3030602298878457,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 142.03315286616646,
+          "sourceKvar": 34.12661943326923,
+          "lossKW": 7.0331528661645955
+        },
+        {
+          "start": 1200,
+          "end": 1260,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 393.3770031055144,
+              "angleDeg": -0.12585090400307458,
+              "currentA": 171.62252866012074,
+              "loadingPct": 71.50938694171698,
+              "sendKW": 115.65569725899127,
+              "sendKvar": 27.601087234195187,
+              "receiveKW": 113.80007684133855,
+              "receiveKvar": 26.89418421794653,
+              "lossKW": 1.8556204176527202,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 391.28123492296083,
+              "angleDeg": -0.167124052990166,
+              "currentA": 25.069086813930113,
+              "loadingPct": 15.193385947836429,
+              "sendKW": 16.73672735768722,
+              "sendKvar": 3.4110927370128987,
+              "receiveKW": 16.649999999998773,
+              "receiveKvar": 3.3809266995560487,
+              "lossKW": 0.08672735768844655,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 382.74371024475516,
+              "angleDeg": -0.4052617235469804,
+              "currentA": 146.56756009592658,
+              "loadingPct": 88.2937109011606,
+              "sendKW": 97.06334948364959,
+              "sendKvar": 23.483091480932544,
+              "receiveKW": 94.54994967197025,
+              "receiveKvar": 22.38750694763642,
+              "lossKW": 2.513399811679334,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 379.95119446890664,
+              "angleDeg": -0.44560424036792157,
+              "currentA": 43.02773351657167,
+              "loadingPct": 43.02773351657167,
+              "sendKW": 27.949949671971414,
+              "sendKvar": 5.695973565695793,
+              "receiveKW": 27.75000000000152,
+              "receiveKvar": 5.634877832593882,
+              "lossKW": 0.19994967196989427,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 115.65569725899127,
+          "sourceKvar": 27.601087234195187,
+          "lossKW": 4.655697258990395
+        },
+        {
+          "start": 1260,
+          "end": 1320,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 392.8127533423005,
+              "angleDeg": -0.13616109937191734,
+              "currentA": 186.23220449720571,
+              "loadingPct": 77.59675187383571,
+              "sendKW": 125.48395652227472,
+              "sendKvar": 30.022407825199604,
+              "receiveKW": 123.29896318078572,
+              "receiveKvar": 29.190029409394267,
+              "lossKW": 2.184993341489014,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 390.5427644851337,
+              "angleDeg": -0.18092930538870436,
+              "currentA": 27.1529616311846,
+              "loadingPct": 16.456340382536123,
+              "sendKW": 18.101745098898085,
+              "sendKvar": 3.6904454910286657,
+              "receiveKW": 18.000000000000536,
+              "receiveKvar": 3.655055891412126,
+              "lossKW": 0.10174509889755018,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 381.27015356285267,
+              "angleDeg": -0.4398682973362892,
+              "currentA": 159.0948574974497,
+              "loadingPct": 95.8402756008733,
+              "sendKW": 105.19721808188808,
+              "sendKvar": 25.499583918366472,
+              "receiveKW": 102.23581076107843,
+              "receiveKvar": 24.20871406057765,
+              "lossKW": 2.9614073208096556,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 378.23753053901834,
+              "angleDeg": -0.4838487515922915,
+              "currentA": 46.72721875893367,
+              "loadingPct": 46.72721875893367,
+              "sendKW": 30.235810761078195,
+              "sendKvar": 6.163813107127474,
+              "receiveKW": 30.00000000000011,
+              "receiveKvar": 6.091759819020281,
+              "lossKW": 0.23581076107808546,
+              "low": true,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 125.48395652227472,
+          "sourceKvar": 30.022407825199604,
+          "lossKW": 5.483956522274306
+        },
+        {
+          "start": 1320,
+          "end": 1380,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 394.2459098363842,
+              "angleDeg": -0.10984506840912348,
+              "currentA": 149.12101762918388,
+              "loadingPct": 62.133757345493294,
+              "sendKW": 100.51307619077309,
+              "sendKvar": 23.89390939286118,
+              "receiveKW": 99.112140283151,
+              "receiveKvar": 23.360219523290855,
+              "lossKW": 1.4009359076220944,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 392.41979810339643,
+              "angleDeg": -0.145728687092871,
+              "currentA": 21.843658602626647,
+              "loadingPct": 13.238580971288878,
+              "sendKW": 14.615846068117673,
+              "sendKvar": 2.977406492439804,
+              "receiveKW": 14.549999999999233,
+              "receiveKvar": 2.954503512224695,
+              "lossKW": 0.06584606811843932,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 385.0118059489728,
+              "angleDeg": -0.35199496080396775,
+              "currentA": 127.28926844920127,
+              "loadingPct": 76.680282198314,
+              "sendKW": 84.49629421503114,
+              "sendKvar": 20.382813030851057,
+              "receiveKW": 82.6005949451382,
+              "receiveKvar": 19.556482579872082,
+              "lossKW": 1.895699269892942,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 382.5883314220037,
+              "angleDeg": -0.3867999773497287,
+              "currentA": 37.34163413898295,
+              "loadingPct": 37.34163413898295,
+              "sendKW": 24.400594945138128,
+              "sendKvar": 4.970187642500253,
+              "receiveKW": 24.249999999999808,
+              "receiveKvar": 4.924172520374653,
+              "lossKW": 0.1505949451383222,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 100.51307619077309,
+          "sourceKvar": 23.89390939286118,
+          "lossKW": 3.5130761907717982
+        },
+        {
+          "start": 1380,
+          "end": 1440,
+          "nodes": [
+            {
+              "id": "B1",
+              "voltageV": 395.16537108542394,
+              "angleDeg": -0.09273919621955566,
+              "currentA": 125.30556969887883,
+              "loadingPct": 52.21065404119951,
+              "sendKW": 84.47921305637784,
+              "sendKvar": 19.99939359591174,
+              "receiveKW": 83.49001945113152,
+              "receiveKvar": 19.62255793677028,
+              "lossKW": 0.9891936052463246,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B2",
+              "voltageV": 393.62639014862924,
+              "angleDeg": -0.12291045028962826,
+              "currentA": 18.409169691395242,
+              "loadingPct": 11.15707254023954,
+              "sendKW": 12.34676785896414,
+              "sendKvar": 2.51388860717701,
+              "receiveKW": 12.299999999999871,
+              "receiveKvar": 2.497621525798136,
+              "lossKW": 0.046767858964269146,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B3",
+              "voltageV": 387.41045561830265,
+              "angleDeg": -0.29566186814927026,
+              "currentA": 106.90609525912657,
+              "loadingPct": 64.4012622042931,
+              "sendKW": 71.14325159216737,
+              "sendKvar": 17.108669329592832,
+              "receiveKW": 69.80606874735162,
+              "receiveKvar": 16.525794756211607,
+              "lossKW": 1.3371828448157514,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            },
+            {
+              "id": "B4",
+              "voltageV": 385.3765777556869,
+              "angleDeg": -0.32469093452951175,
+              "currentA": 31.338762436203925,
+              "loadingPct": 31.338762436203925,
+              "sendKW": 20.606068747351802,
+              "sendKvar": 4.1951124380213045,
+              "receiveKW": 20.50000000000026,
+              "receiveKvar": 4.162702542997221,
+              "lossKW": 0.10606874735154606,
+              "low": false,
+              "high": false,
+              "overloaded": false
+            }
+          ],
+          "sourceKW": 84.47921305637784,
+          "sourceKvar": 19.99939359591174,
+          "lossKW": 2.4792130563778914
+        }
+      ]
+    }
+  }
+}
